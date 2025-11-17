@@ -1,0 +1,10 @@
+{
+  "title": "Users Overview",
+  "description": "Basic user information snapshot.",
+  "headers": ["User ID", "Name", "Email", "Signups"],
+  "rows": [
+    ["u_1001", "Alice", "alice@example.com", 5],
+    ["u_1002", "Bob", "bob@example.com", 3],
+    ["u_1003", "Carol", "carol@example.com", 8]
+  ]
+}

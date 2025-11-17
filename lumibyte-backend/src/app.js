@@ -1,0 +1,16 @@
+const express = require("express");
+const cors = require("cors");
+const path = require("path");
+const sessionsRoutes = require("./routes/sessions.routes");
+const mockRoutes = require("./routes/mock.routes");
+const notFound = require("./middleware/notfound.handler");
+const errorHandler = require("./middleware/error.handler");
+const app = express();
+app.use(cors());
+app.use(express.json());
+app.use("/api/sessions", sessionsRoutes);
+app.use("/api/mock", mockRoutes);
+app.use("/api", (req, res) => res.status(200).json({ status: "ok" }));
+app.use(notFound);
+app.use(errorHandler);
+module.exports = app;

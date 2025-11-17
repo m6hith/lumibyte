@@ -1,0 +1,30 @@
+[
+  {
+    "sessionId": "beff4b77-859d-4a68-b927-8063e99a58e7",
+    "title": "Session 2025-11-17T03:59:58.236Z",
+    "createdAt": "2025-11-17T03:59:58.236Z",
+    "lastUpdated": "2025-11-17T04:00:12.545Z",
+    "latestMessagePreview": "Mock answer for: Hi"
+  },
+  {
+    "sessionId": "d981476d-a638-4f81-b99b-63e63be05383",
+    "title": "Session 2025-11-17T03:59:55.310Z",
+    "createdAt": "2025-11-17T03:59:55.310Z",
+    "lastUpdated": "2025-11-17T03:59:55.310Z",
+    "latestMessagePreview": ""
+  },
+  {
+    "sessionId": "6ed3a01f-5f01-4e23-8e98-c54927849337",
+    "title": "Session 2025-11-17T03:53:39.663Z",
+    "createdAt": "2025-11-17T03:53:39.663Z",
+    "lastUpdated": "2025-11-17T03:53:55.821Z",
+    "latestMessagePreview": "Mock answer for: Hi"
+  },
+  {
+    "sessionId": "4930d7db-730f-4f4f-a446-7a0a36dab6bc",
+    "title": "Session 2025-11-17T03:42:23.830Z",
+    "createdAt": "2025-11-17T03:42:23.830Z",
+    "lastUpdated": "2025-11-17T03:43:11.704Z",
+    "latestMessagePreview": "Mock answer for: show me sales"
+  }
+]

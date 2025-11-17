@@ -1,0 +1,60 @@
+{
+  "sessionId": "6ed3a01f-5f01-4e23-8e98-c54927849337",
+  "title": "Session 2025-11-17T03:53:39.663Z",
+  "createdAt": "2025-11-17T03:53:39.663Z",
+  "lastUpdated": "2025-11-17T03:53:55.821Z",
+  "messages": [
+    {
+      "messageId": "09c726a0-b6c4-44a3-8dfd-db215a77ae83",
+      "role": "user",
+      "text": "Hi",
+      "createdAt": "2025-11-17T03:53:55.819Z"
+    },
+    {
+      "messageId": "ffa4952d-99da-4654-9384-1035960b8f1e",
+      "role": "assistant",
+      "text": "Mock answer for: Hi",
+      "table": {
+        "title": "Monthly Sales Summary",
+        "description": "Summary of monthly sales by region and product.",
+        "headers": [
+          "Region",
+          "Product",
+          "Units Sold",
+          "Revenue"
+        ],
+        "rows": [
+          [
+            "North",
+            "Widget A",
+            120,
+            2400
+          ],
+          [
+            "South",
+            "Widget B",
+            80,
+            1600
+          ],
+          [
+            "East",
+            "Widget A",
+            100,
+            2000
+          ],
+          [
+            "West",
+            "Widget C",
+            60,
+            1200
+          ]
+        ]
+      },
+      "createdAt": "2025-11-17T03:53:55.821Z",
+      "feedback": {
+        "likes": 0,
+        "dislikes": 0
+      }
+    }
+  ]
+}
